@@ -5,17 +5,17 @@
   "updated": "2026-12-16",
   "period": "monthly",
   "inventory": {
-    "active": 105,
-    "change_pct": 2.5
+    "active": 1000,
+    "change_pct": -0.0
   },
   "pricing": {
-    "median_list": 289500,
-    "median_sale": 281000,
+    "median_list": 235924,
+    "median_sale": 228847,
     "spread_pct": -3.0,
     "trend": "heating"
   },
   "velocity": {
-    "avg_dom": 28,
+    "avg_dom": 22,
     "dom_change": -2,
     "absorption_rate": 1.1,
     "months_supply": 2.8
@@ -27,10 +27,10 @@
   },
   "history": {
     "median_list": [
-      285000,
-      287500,
-      289500,
-      291000
+      234479.4769740875,
+      235225.7952743461,
+      235827.34368924866,
+      235924.77128514714
     ]
   },
   "weekly_insights": [
