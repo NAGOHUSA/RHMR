@@ -2,20 +2,20 @@
   "market": "Houston County, GA",
   "zip": "31088",
   "city": "Warner Robins",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "period": "monthly",
   "inventory": {
-    "active": 384,
-    "change_pct": -0.3
+    "active": 105,
+    "change_pct": 2.5
   },
   "pricing": {
-    "median_list": 238250,
-    "median_sale": 231103,
+    "median_list": 289500,
+    "median_sale": 281000,
     "spread_pct": -3.0,
     "trend": "heating"
   },
   "velocity": {
-    "avg_dom": 22,
+    "avg_dom": 28,
     "dom_change": -2,
     "absorption_rate": 1.1,
     "months_supply": 2.8
@@ -27,10 +27,10 @@
   },
   "history": {
     "median_list": [
-      236040.16589208876,
-      236889.21963537563,
-      237643.20783950062,
-      238250.93835996278
+      285000,
+      287500,
+      289500,
+      291000
     ]
   },
   "weekly_insights": [
